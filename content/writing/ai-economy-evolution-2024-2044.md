@@ -171,3 +171,5 @@ ShowToc: true
 ---
 
 *本文基于开源混合经济仿真项目《AI 时代全球经济演化模型（2024–2044）》完整实验结果撰写。以上数字均来自预设参数与历史校准下的沙盘推演，旨在揭示结构性机制与风险边界，而非对具体年份的精确预言。*
+
+*项目完整源码、历史校准数据、仿真脚本与敏感性分析结果已开源于 GitHub：[FlamingoCheers/ai-economy-evolution-2024-2044](https://github.com/FlamingoCheers/ai-economy-evolution-2024-2044)。*
